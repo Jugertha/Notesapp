@@ -1,0 +1,4 @@
+i think its working
+it does function?
+i think its missing the delete function and maybe the edit function
+theres no 5th note it functions the delete and edit
